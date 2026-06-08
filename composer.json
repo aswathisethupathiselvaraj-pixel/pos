@@ -1,0 +1,20 @@
+{
+    "name": "acer/pos_backend",
+    "autoload": {
+        "psr-4": {
+            "Acer\\PosBackend\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Aswathiselvaannam",
+            "email": "aswathiselvaannam@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "razorpay/razorpay": "^2.9",
+        "picqer/php-barcode-generator": "^3.2",
+        "dompdf/dompdf": "^3.1"
+    }
+}
